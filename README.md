@@ -218,10 +218,6 @@ B.Tech in Computer Science & Engineering
 
 Passionate about transforming raw data into meaningful insights and solving real-world business problems through data analytics.
 
-🔗 **GitHub:** https://github.com/YOUR-USERNAME
-
-💼 **LinkedIn:** https://www.linkedin.com/in/YOUR-LINKEDIN/
-
 ---
 
 ⭐ If you find this project useful, consider giving this repository a star!
